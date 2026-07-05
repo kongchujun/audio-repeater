@@ -1,0 +1,7 @@
+.env
+data/
+build/
+web/node_modules/
+web/dist/
+.idea/
+.DS_Store
